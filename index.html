@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hey, I'm Anuga ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Soft floating background blobs -->
+  <div class="bg-blob blob-1" aria-hidden="true"></div>
+  <div class="bg-blob blob-2" aria-hidden="true"></div>
+
+  <!-- Minimal top progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero reveal" id="home">
+      <div class="hero-badge">A little introduction for you ✨</div>
+      <div class="hero-image-wrap">
+        <img src="assets/beach.jpg" alt="Anuga Chanmira Anodh at the beach" class="hero-img" />
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="accent">Anuga</span>
+      </h1>
+      <p class="hero-subtitle">Anuga Chanmira Anodh · 18 Years Old</p>
+      <p class="hero-bio">
+        From Gampaha, passionate about IT, creativity, and capturing moments.
+        I made this little space so you could get to know me a bit better.
+      </p>
+      <a href="#about" class="scroll-btn">
+        <span>Scroll to know me</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 5v14M19 12l-7 7-7-7"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- About & Family Section -->
+    <section class="card reveal" id="about">
+      <div class="section-tag">01 · Roots & Family</div>
+      <h2 class="section-title">Where I'm From</h2>
+      <div class="family-img-wrap">
+        <img src="assets/family.jpg" alt="Anuga with family" class="family-img" loading="lazy" />
+      </div>
+      <p class="section-text">
+        I live in <strong>Gampaha</strong> and studied at <strong>Bandaranayake College Gampaha</strong>.
+        I have one sister who studied at the <strong>University of Sri Jayewardenepura</strong>.
+        Family means a lot to me, and they've always supported everything I do.
+      </p>
+      <div class="info-pills">
+        <span class="pill">📍 Gampaha</span>
+        <span class="pill">🏫 Bandaranayake College</span>
+        <span class="pill">👨‍👩‍👧‍👦 1 Sister (USJ)</span>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="card reveal" id="education">
+      <div class="section-tag">02 · Academics</div>
+      <h2 class="section-title">My Study Journey</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>G.C.E. O/L Examination</h3>
+            <p class="highlight-stat">9 A's</p>
+            <p>Passed with 9 A's and chose the Mathematics stream with IT for my A/Ls, as I'm really interested in the IT field.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>G.C.E. A/L Examination (2026)</h3>
+            <p class="highlight-stat">Results: A C C</p>
+            <p>
+              Got an <strong>'A' for IT</strong> and <strong>'C's for Physics &amp; Combined Mathematics</strong>.
+              Currently waiting to enter university!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Section -->
+    <section class="card reveal" id="work">
+      <div class="section-tag">03 · What I Do</div>
+      <h2 class="section-title">Digital Marketing Officer</h2>
+      <p class="section-text">
+        While waiting for university, I'm working at <strong>Mount Lavinia Gems (Pvt) Ltd</strong> as a
+        Digital Marketing Officer. I love blending tech with creativity every day.
+      </p>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <span class="skill-icon">🎬</span>
+          <span>Video Editing</span>
+        </div>
+        <div class="skill-box">
+          <span class="skill-icon">📸</span>
+          <span>Video Shooting</span>
+        </div>
+        <div class="skill-box">
+          <span class="skill-icon">📱</span>
+          <span>Social Media</span>
+        </div>
+        <div class="skill-box">
+          <span class="skill-icon">🎨</span>
+          <span>Graphic Design</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Ending Section -->
+    <section class="card ending-card reveal" id="feedback">
+      <div class="section-tag">04 · Your Turn</div>
+      <h2 class="section-title">What do you think about me?</h2>
+      <p class="section-text">
+        Now that you know a little bit about me, I'd love to know what you think.
+        Tap the button below to rate!
+      </p>
+      <p class="section-text" style="font-style: italic; font-weight: 500; color: var(--accent-dark);">
+        Age is just a number ✨
+      </p>
+      <button class="primary-btn" id="openRatingBtn" type="button">
+        <span>Rate Me</span>
+        <span class="btn-heart">♥</span>
+      </button>
+    </section>
+
+    <footer class="footer">
+      <p>Made with warmth by Anuga ✨</p>
+    </footer>
+  </main>
+
+  <!-- Popup Modal: Step 1 (5 Hearts) & Step 2 (WhatsApp Number) -->
+  <div class="modal-overlay" id="feedbackModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModalBtn" type="button" aria-label="Close popup">&times;</button>
+
+      <!-- Step 1: 5-Heart Rating -->
+      <div class="modal-step" id="stepRating">
+        <div class="modal-emoji">💭</div>
+        <h3 id="modalTitle">What do you think about me?</h3>
+        <p class="modal-desc">Tap a heart to rate!</p>
+
+        <div class="hearts-row" id="heartsRow" role="radiogroup" aria-label="Heart rating">
+          <button type="button" class="heart-btn" data-value="1" aria-label="1 heart">♥</button>
+          <button type="button" class="heart-btn" data-value="2" aria-label="2 hearts">♥</button>
+          <button type="button" class="heart-btn" data-value="3" aria-label="3 hearts">♥</button>
+          <button type="button" class="heart-btn" data-value="4" aria-label="4 hearts">♥</button>
+          <button type="button" class="heart-btn" data-value="5" aria-label="5 hearts">♥</button>
+        </div>
+
+        <p class="rating-label" id="ratingLabel">Select 1 to 5 hearts</p>
+
+        <textarea
+          id="feedbackNote"
+          class="modal-input"
+          rows="2"
+          placeholder="Anything you'd like to say? (optional)"
+        ></textarea>
+
+        <button class="primary-btn full-width" id="nextToWhatsappBtn" type="button" disabled>
+          Continue
+        </button>
+      </div>
+
+      <!-- Step 2: Optional WhatsApp Number -->
+      <div class="modal-step hidden" id="stepWhatsapp">
+        <div class="modal-emoji">💬</div>
+        <h3>One last thing...</h3>
+        <p class="modal-desc">
+          If you'd like, you can share your WhatsApp number so we can chat 😊
+        </p>
+
+        <input
+          type="tel"
+          id="whatsappInput"
+          class="modal-input"
+          placeholder="e.g. 07X XXX XXXX (optional)"
+          autocomplete="tel"
+        />
+
+        <div class="modal-actions">
+          <button class="secondary-btn" id="skipSubmitBtn" type="button">
+            Skip &amp; Send
+          </button>
+          <button class="primary-btn" id="finalSubmitBtn" type="button">
+            Send ♥
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 3: Thank You -->
+      <div class="modal-step hidden" id="stepThanks">
+        <div class="modal-emoji">🥰</div>
+        <h3>Thank you!</h3>
+        <p class="modal-desc" id="thanksMessage">
+          Your response has been sent. That really made my day!
+        </p>
+        <button class="primary-btn full-width" id="doneModalBtn" type="button">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
